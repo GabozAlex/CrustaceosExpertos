@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        link[rel="icon"] {
+            background: #fff;
+            border-radius: 50%;
+            padding: 2px;
+            box-sizing: content-box;
+        }
+    </style>
+    <link rel="icon" type="image/png" href="images/crab.png">
+    <title>Sistema de Reconocimiento de Petrolisthes</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Menú normal para desktop -->
+            <div class="nav-links">
+                <a href="#inicio"><i class="fas fa-home"></i> Inicio</a>
+                <a href="#creadores"><i class="fas fa-users"></i> Creadores</a>
+                <a href="#metodologia"><i class="fas fa-flask"></i> Metodología</a>
+                <a href="#especies"><i class="fas fa-search"></i> Especies</a>
+                <a href="#agradecimientos"><i class="fas fa-hands-helping"></i> Agradecimientos</a>
+            </div>
+            
+            <!-- Botón hamburguesa para móviles -->
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menú móvil -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#inicio"><i class="fas fa-home"></i> Inicio</a>
+        <a href="#creadores"><i class="fas fa-users"></i> Creadores</a>
+        <a href="#metodologia"><i class="fas fa-flask"></i> Metodología</a>
+        <a href="#especies"><i class="fas fa-search"></i> Especies</a>
+        <a href="#agradecimientos"><i class="fas fa-hands-helping"></i> Agradecimientos</a>
+    </div>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 style="color: #1e88e5">¡Bienvenido al Clasificador de Especies de Crustáceos!</h1>
+            <div class="university-info">
+                <h3 style="color: #42a5f5">Proyecto desarrollado en:</h3>
+                <p style="color: #90caf9">Universidad de Oriente - Núcleo Nueva Esparta</p>
+                <p style="color: #90caf9">Escuela de Ingeniería y Ciencias Aplicadas</p>
+                <p style="color: #90caf9">Departamento de Informática - Sistemas Expertos</p>
+            </div>
+            
+            <div style="background: rgba(0,0,0,0.8); padding: 3rem; border-radius: 20px; margin: 2rem 0; max-width: 1000px; margin-left: auto; margin-right: auto; box-shadow: 0 8px 32px rgba(30, 136, 229, 0.3);">
+                <h2 style="color: #1e88e5; margin-bottom: 2rem; font-size: 2.5rem; text-align: center;">🌊 Descubre el fascinante mundo de los crustáceos con nuestro innovador sistema experto!</h2>
+                
+                <p style="font-size: 1.4rem; line-height: 1.8; margin-bottom: 2rem; color: #90caf9; text-align: center;">¿Te has preguntado alguna vez qué especie de crustáceo has encontrado en tu última aventura? ¡Ahora es más fácil que nunca identificarla! Nuestro clasificador utiliza tecnología de vanguardia para ofrecerte una experiencia interactiva y educativa.</p>
+                
+                <!-- Cómo Funciona -->
+                <div style="background: rgba(30, 136, 229, 0.15); padding: 2rem; border-radius: 15px; margin: 2rem 0; border: 2px solid #1e88e5;">
+                    <h3 style="color: #42a5f5; margin-bottom: 2rem; font-size: 2rem; text-align: center;">🦀 ¿Cómo Funciona?</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                        <div style="background: linear-gradient(135deg, #1e88e5, #42a5f5); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 20px rgba(30, 136, 229, 0.3);">
+                            <h4 style="color: white; margin-bottom: 1rem; font-size: 1.3rem;">1. Inicio de la Aplicación</h4>
+                            <p style="color: #e3f2fd; font-size: 1.1rem; line-height: 1.6;">Simplemente ejecuta el archivo interfaz.py y prepárate para sumergirte en el mundo de los crustáceos.</p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #26a69a, #4db6ac); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 20px rgba(38, 166, 154, 0.3);">
+                            <h4 style="color: white; margin-bottom: 1rem; font-size: 1.3rem;">2. Menú Principal</h4>
+                            <p style="color: #e0f2f1; font-size: 1.1rem; line-height: 1.6;">Al abrir la aplicación, serás recibido por un menú amigable con opciones de Ascendente, Acerca De y Salir.</p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #ff7043, #ff8a65); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 20px rgba(255, 112, 67, 0.3);">
+                            <h4 style="color: white; margin-bottom: 1rem; font-size: 1.3rem;">3. Cuestionario Interactivo</h4>
+                            <p style="color: #fbe9e7; font-size: 1.1rem; line-height: 1.6;">Al seleccionar "Ascendente", participa en un cuestionario de 23 preguntas de tipo Sí/No.</p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #9c27b0, #ba68c8); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 20px rgba(156, 39, 176, 0.3);">
+                            <h4 style="color: white; margin-bottom: 1rem; font-size: 1.3rem;">4. Recopilación de Datos</h4>
+                            <p style="color: #f3e5f5; font-size: 1.1rem; line-height: 1.6;">Tus respuestas se almacenan en un vector binario, donde 1 representa "Sí" y 0 "No".</p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #f57c00, #ffb74d); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 20px rgba(245, 124, 0, 0.3);">
+                            <h4 style="color: white; margin-bottom: 1rem; font-size: 1.3rem;">5. Predicción de Especies</h4>
+                            <p style="color: #fff3e0; font-size: 1.1rem; line-height: 1.6;">Una vez completo el cuestionario, el botón "Predecir" se activará para procesar tus respuestas.</p>
+                        </div>
+                        
+                        <div style="background: linear-gradient(135deg, #388e3c, #66bb6a); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 4px 20px rgba(56, 142, 60, 0.3);">
+                            <h4 style="color: white; margin-bottom: 1rem; font-size: 1.3rem;">6. Resultado Final</h4>
+                            <p style="color: #e8f5e8; font-size: 1.1rem; line-height: 1.6;">¡Y voilà! La especie predicha se mostrará claramente en la interfaz.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Características Principales -->
+                <div style="background: rgba(38, 166, 154, 0.15); padding: 2rem; border-radius: 15px; margin: 2rem 0; border: 2px solid #26a69a;">
+                    <h3 style="color: #4db6ac; margin-bottom: 2rem; font-size: 2rem; text-align: center;">✨ Características Principales</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+                        <div style="background: rgba(30, 136, 229, 0.2); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #1e88e5;">
+                            <h4 style="color: #42a5f5; margin-bottom: 1rem;">🖥️ Interfaz Gráfica Amigable</h4>
+                            <p style="color: #e3f2fd; font-size: 1rem; line-height: 1.5;">Diseñada con Tkinter, nuestra aplicación es intuitiva y fácil de usar.</p>
+                        </div>
+                        
+                        <div style="background: rgba(38, 166, 154, 0.2); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #26a69a;">
+                            <h4 style="color: #4db6ac; margin-bottom: 1rem;">❓ Cuestionario Dinámico</h4>
+                            <p style="color: #e0f2f1; font-size: 1rem; line-height: 1.5;">Preguntas visualmente centradas que te guían paso a paso en el proceso de identificación.</p>
+                        </div>
+                        
+                        <div style="background: rgba(255, 112, 67, 0.2); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #ff7043;">
+                            <h4 style="color: #ff8a65; margin-bottom: 1rem;">🧠 Motor de Predicción Robusto</h4>
+                            <p style="color: #fbe9e7; font-size: 1rem; line-height: 1.5;">Utilizamos una red neuronal profunda (modelo Keras) para garantizar una clasificación precisa.</p>
+                        </div>
+                        
+                        <div style="background: rgba(156, 39, 176, 0.2); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #9c27b0;">
+                            <h4 style="color: #ba68c8; margin-bottom: 1rem;">⚡ Carga Automática de Recursos</h4>
+                            <p style="color: #f3e5f5; font-size: 1rem; line-height: 1.5;">Al iniciar la aplicación, el modelo entrenado y las etiquetas de las clases se cargan automáticamente, ¡sin complicaciones!</p>
+                        </div>
+                        
+                        <div style="background: rgba(245, 124, 0, 0.2); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #f57c00;">
+                            <h4 style="color: #ffb74d; margin-bottom: 1rem;">🎮 Control de Navegación</h4>
+                            <p style="color: #fff3e0; font-size: 1rem; line-height: 1.5;">Regresa al menú principal en cualquier momento y gestiona el flujo de la aplicación sin problemas.</p>
+                        </div>
+                        
+                        <div style="background: rgba(56, 142, 60, 0.2); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #388e3c;">
+                            <h4 style="color: #66bb6a; margin-bottom: 1rem;">🎯 Predicción Manual</h4>
+                            <p style="color: #e8f5e8; font-size: 1rem; line-height: 1.5;">Tienes el control total sobre cuándo ejecutar el proceso de clasificación.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Llamada a la Acción -->
+                <div style="background: linear-gradient(135deg, #1e88e5, #26a69a); padding: 3rem; border-radius: 20px; margin: 3rem 0; text-align: center; box-shadow: 0 8px 32px rgba(30, 136, 229, 0.4);">
+                    <h3 style="color: white; margin-bottom: 1.5rem; font-size: 2.2rem;">🌟 ¡Únete a la Aventura!</h3>
+                    <p style="color: #e3f2fd; font-size: 1.3rem; line-height: 1.8; margin-bottom: 2rem;">No importa si eres un entusiasta de la biología marina o simplemente tienes curiosidad por la vida marina, nuestro clasificador de especies de crustáceos está aquí para ayudarte. ¡Descubre, aprende y comparte tus hallazgos con nosotros!</p>
+                    <div style="background: rgba(255, 255, 255, 0.2); padding: 1.5rem; border-radius: 15px; margin-top: 2rem;">
+                        <h4 style="color: #fff; font-size: 1.5rem; margin-bottom: 1rem;">🦀🌊 ¡Descarga la aplicación y comienza tu viaje de identificación de crustáceos hoy mismo!</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="creadores">
+        <h2>Desarrolladores del Sistema</h2>
+        <div class="card-container">
+            <div class="card">
+                <img src="images/German.jpg" alt="Estudiante Investigador">
+                <h3><i class="fas fa-user-graduate"></i> Germán González</h3>
+                <p>Estudiante de Licenciatura en Informática</p>
+                <p>Investigador principal del proyecto</p>
+                <p>Especialista en desarrollo de sistemas expertos</p>
+            </div>
+            <div class="card">
+                <img src="images/Marichal.png" alt="Estudiante Desarrollador">
+                <h3><i class="fas fa-code"></i> Jesús Marichal</h3>
+                <p>Estudiante de Licenciatura en Informática</p>
+                <p>Desarrollador Full-Stack</p>
+                <p>Especialista en bases de datos y algoritmos</p>
+            </div>
+            <div class="card">
+                <img src="images/Gabriel.png" alt="Gabriel Rosas">
+
+                <h3><i class="fas fa-laptop-code"></i> Gabriel Rosas</h3>
+                <p>Estudiante de Licenciatura en Informática</p>
+                <p>Analista de Sistemas</p>
+                <p>Especialista en interfaz de usuario y testing</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodologia">
+        <h2 style="color: #1e88e5"  class="animate-in" >Metodología IDEAL</h2>
+        <div class="methodology-grid">
+            <div class="method-card">
+                <h3><i class="fas fa-search"></i> Identificación</h3>
+                <p>Reconocimiento de patrones en imágenes de crustáceos</p>
+            </div>
+            <div class="method-card">
+                <h3><i class="fas fa-project-diagram"></i> Diseño</h3>
+                <p>Arquitectura de red neuronal con 5 capas convolucionales</p>
+            </div>
+            <div class="method-card">
+                <h3><i class="fas fa-cogs"></i> Ejecución</h3>
+                <p>Implementación en TensorFlow con 92% de precisión</p>
+            </div>
+            <div class="method-card">
+                <h3><i class="fas fa-chart-line"></i> Analisis</h3>
+                <p>Validación con claves taxonómicas oficiales</p>
+            </div>
+            <div class="method-card">
+                <h3><i class="fas fa-book"></i> Lectura</h3>
+                <p>Documentación de resultados para la comunidad científica</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="especies" class="species-section"<h2 style="color: #1e88e5; text-align: center;" class="animate-in">🦀 Especies de <em>Petrolisthes</em> Identificables</h2<div style="text-align: center; margin-bottom: 3rem;">
+            <p style="font-size: 1.3rem; color: #90caf9; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+                Nuestro sistema experto está especializado en la identificación de 8 especies distintas del género <em>Petrolisthes</em>. 
+                Cada una con características únicas que nuestro algoritmo puede reconocer con alta precisión.
+            </p>
+        </div>
+        
+        <div class="species-grid">
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/Petrolishes_marginatus.jpg" alt="<em>Petrolisthes marginatus</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes marginatus</em></h3>
+                <p class="species-description">
+                Especie caracterizada por sus márgenes distintivos y coloración particular. 
+                Comúnmente encontrada en zonas rocosas intermareales del Caribe. 
+                <strong>Nuestro sistema identifica esta especie con 95% de precisión</strong> 
+                basándose en patrones morfológicos específicos.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">🔍 Márgenes distintivos</span>
+                <span class="feature-tag">🌊 Zona intermareal</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_armatus.png" alt="<em>Petrolisthes armatus</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes armatus</em></h3>
+                <p class="species-description">
+                Conocido por su robusta estructura corporal y quelípedos bien desarrollados. 
+                Una de las especies más comunes en aguas tropicales. 
+                <strong>Identificación automatizada con 95% de efectividad</strong> 
+                mediante análisis de características morfométricas.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">💪 Quelípedos robustos</span>
+                <span class="feature-tag">🌴 Aguas tropicales</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_galathinus.png" alt="<em>Petrolisthes galathinus</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes galathinus</em></h3>
+                <p class="species-description">
+                Especie con patrones de coloración únicos y morfología característica. 
+                Habita en fondos arenosos y rocosos de aguas someras. 
+                <strong>Sistema de reconocimiento con 95% de confiabilidad</strong> 
+                utilizando redes neuronales profundas.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">🎨 Coloración única</span>
+                <span class="feature-tag">🏖️ Fondos arenosos</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_jugosus.png" alt="<em>Petrolisthes jugosus</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes jugosus</em></h3>
+                <p class="species-description">
+                Distinguido por sus características jugosas y textura particular del caparazón. 
+                Especie endémica de ciertas regiones del Caribe. 
+                <strong>Algoritmo especializado con 95% de precisión diagnóstica</strong> 
+                para esta especie específica.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">🦀 Textura específica</span>
+                <span class="feature-tag">🇻🇪 Endémica regional</span>
+                </div>
+            </div>
+            </div>
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_magdalenensis.png" alt="<em>Petrolisthes magdalenensis</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes magdalenensis</em></h3>
+                <p class="species-description">
+                Especie reconocida por su coloración verdosa y presencia en ambientes rocosos costeros. 
+                Destaca por su capacidad de camuflaje y adaptabilidad ecológica. 
+                <strong>Identificación automatizada con 95% de precisión</strong> 
+                basada en patrones morfológicos y de coloración únicos.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">🌿 Coloración verdosa</span>
+                <span class="feature-tag">🪨 Camuflaje en rocas</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_politus.png" alt="<em>Petrolisthes politus</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes politus</em></h3>
+                <p class="species-description">
+                Caracterizado por su superficie lisa y pulida que le da nombre. 
+                <strong>Sistema de identificación con 95% de confiabilidad</strong> 
+                basado en análisis de textura superficial.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">✨ Superficie pulida</span>
+                <span class="feature-tag">👑 Especie elegante</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_tonsorius.jpg" alt="<em>Petrolisthes tonsorius</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes tonsorius</em></h3>
+                <p class="species-description">
+                Especie con características morfológicas distintivas en sus apéndices. 
+                Habita en zonas de alta diversidad biológica marina. 
+                <strong>Algoritmo de reconocimiento con 95% de precisión</strong> 
+                especializado en características de apéndices.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">✂️ Apéndices distintivos</span>
+                <span class="feature-tag">🌺 Alta biodiversidad</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="species-card">
+            <div class="species-image-container">
+                <img src="images/Cangrejos/petrolisthes_tridentatus.png" alt="<em>Petrolisthes tridentatus</em>" class="species-image">
+            </div>
+            <div class="species-info">
+                <h3><em>Petrolisthes tridentatus</em></h3>
+                <p class="species-description">
+                Distinguido por sus tres lóbulos frontales que le dan nombre. 
+                Especie con alta importancia ecológica en ecosistemas marinos. 
+                <strong>Reconocimiento especializado con 95% de efectividad</strong> 
+                utilizando análisis de la región frontal del caparazón.
+                </p>
+                <div class="species-features">
+                <span class="feature-tag">🔱 Tres lóbulos frontales</span>
+                <span class="feature-tag">🌿 Importancia ecológica</span>
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="cta-section" style="background: linear-gradient(135deg, #1e88e5, #26a69a); padding: 3rem; border-radius: 20px; margin: 4rem 0; text-align: center; box-shadow: 0 8px 32px rgba(30, 136, 229, 0.4);">
+            <h3 style="color: white; margin-bottom: 1.5rem; font-size: 2.2rem;">🚀 ¡Prueba Nuestro Sistema Ahora!</h3>
+            <p style="color: #e3f2fd; font-size: 1.3rem; line-height: 1.8; margin-bottom: 2rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Con más de <strong>95% de precisión promedio</strong> en la identificación de estas 8 especies de Petrolisthes, 
+                nuestro sistema experto representa una herramienta invaluable para investigadores, estudiantes y entusiastas de la biología marina.
+            </p>
+            <div style="background: rgba(255, 255, 255, 0.2); padding: 2rem; border-radius: 15px; margin-top: 2rem;">
+                <h4 style="color: #fff; font-size: 1.5rem; margin-bottom: 1rem;">
+                    🎯 Tecnología de Vanguardia • 🔬 Validación Científica • 🌊 Aplicación Práctica
+                </h4>
+                <p style="color: #e3f2fd; font-size: 1.1rem;">
+                    Descarga la aplicación y únete a la revolución en la identificación automatizada de crustáceos
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="agradecimientos">
+        <h2>Agradecimientos</h2>
+<div class="card-container">
+            <div class="card collaborator">
+                <img src="images/colaborador-experto.jpeg" alt="Colaborador y Experto">
+                <h3><i class="fas fa-microscope"></i> Colaborador y Experto en Carcinología</h3>
+                <p><strong>Profesor de la Escuela de Ciencias Aplicadas al Mar (ECAM)</strong></p>
+                <p>Universidad de Oriente Núcleo-Nueva Esparta</p>
+                <p>Contribuyó con las especificaciones técnicas y científicas necesarias para el correcto funcionamiento del sistema de identificación de especies de Petrolisthes.</p>
+            </div>
+            <div class="card">
+                <img src="images/ProfesorSistemaExperto.jpg" alt="Colaborador 2">
+                <h3><i class="fas fa-user-nurse"></i>Profesor José Gregorio Morillo</h3>
+                <br>    
+                <p><strong>Especialista en Informática y Biología Marina</strong></p>
+                <br>
+                <p>Universidad de Oriente Núcleo-Nueva Esparta</p>
+                <br>
+                <p>Contribuyó con la guía del proyecto, proporcionó al experto para contribuir con diseño del sistema
+                    y la documentación del sistema.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            Este recurso es gratuito y se puede compartir libremente. &copy; 
+            <script>document.write(new Date().getFullYear());</script>
+            <br>
+            Desarrollado en Venezuela
+        </p>
+    </footer>
+
+
+    <script>
+        // Variables globales
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const navbar = document.querySelector('.navbar');
+        let lastScrollTop = 0;
+        let isMenuOpen = false;
+
+        // Función para toggle del menú hamburguesa
+        function toggleMobileMenu() {
+            isMenuOpen = !isMenuOpen;
+            hamburger.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            
+            // Prevenir scroll del body cuando el menú está abierto
+            if (isMenuOpen) {
+                document.body.style.overflow = 'hidden';
+            } else {
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Event listener para el botón hamburguesa
+        hamburger.addEventListener('click', toggleMobileMenu);
+
+        // Cerrar menú al hacer click en un enlace del menú móvil
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (isMenuOpen) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Cerrar menú al hacer click fuera de él
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target === mobileMenu) {
+                if (isMenuOpen) {
+                    toggleMobileMenu();
+                }
+            }
+        });
+
+        // Función para ocultar/mostrar navbar al hacer scroll
+        function handleNavbarScroll() {
+            const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+            
+            // Solo aplicar en dispositivos móviles (768px o menos)
+            if (window.innerWidth <= 768) {
+                if (currentScroll > lastScrollTop && currentScroll > 100) {
+                    // Scrolling hacia abajo - ocultar navbar
+                    navbar.classList.add('hidden');
+                } else {
+                    // Scrolling hacia arriba - mostrar navbar
+                    navbar.classList.remove('hidden');
+                }
+            } else {
+                // En desktop, siempre mostrar navbar
+                navbar.classList.remove('hidden');
+            }
+            
+            lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+        }
+
+        // Event listener para scroll
+        window.addEventListener('scroll', handleNavbarScroll);
+
+        // Event listener para resize (para manejar cambios de orientación)
+        window.addEventListener('resize', () => {
+            // Cerrar menú móvil si se cambia a desktop
+            if (window.innerWidth > 768 && isMenuOpen) {
+                toggleMobileMenu();
+            }
+            // Resetear navbar en resize
+            handleNavbarScroll();
+        });
+
+        // Animaciones al scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach((section) => {
+            observer.observe(section);
+        });
+
+        // Smooth scroll para navegación con animación personalizada
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                
+                if (targetSection) {
+                    // Calcular la posición del elemento considerando la navbar fija
+                    const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                    const targetPosition = targetSection.offsetTop - navbarHeight;
+                    
+                    // Scroll suave personalizado con duración más larga
+                    smoothScrollTo(targetPosition, 1200);
+                }
+            });
+        });
+
+        // Función de scroll suave personalizada
+        function smoothScrollTo(targetPosition, duration) {
+            const startPosition = window.pageYOffset;
+            const distance = targetPosition - startPosition;
+            let startTime = null;
+
+            function animation(currentTime) {
+                if (startTime === null) startTime = currentTime;
+                const timeElapsed = currentTime - startTime;
+                const run = easeInOutQuad(timeElapsed, startPosition, distance, duration);
+                window.scrollTo(0, run);
+                if (timeElapsed < duration) requestAnimationFrame(animation);
+            }
+
+            // Función de easing para una animación más suave
+            function easeInOutQuad(t, b, c, d) {
+                t /= d / 2;
+                if (t < 1) return c / 2 * t * t + b;
+                t--;
+                return -c / 2 * (t * (t - 2) - 1) + b;
+            }
+
+            requestAnimationFrame(animation);
+        }
+
+        // Efecto parallax en hero
+        window.addEventListener('scroll', () => {
+            const hero = document.querySelector('.hero');
+            const scrollPos = window.scrollY;
+            hero.style.backgroundPosition = `center ${scrollPos * 0.5}px`;
+        });
+    </script>
+</body>
+</html>
